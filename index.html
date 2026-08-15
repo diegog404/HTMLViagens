@@ -4,12 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
+        <nav>
+            <ul>
+                <li><a href="#">Pacotes</a></li>
+                <li><a href="#">Taxa</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
         <h1>Venha realizar a viagem dos seus sonhos!</h1> 
     </header>
-    <section>
+    <section id="pacotes">
 
         <h2>Conheça nossos pacotes</h2>
 
@@ -18,6 +27,7 @@
         <a href="https://www.lipsum.com/">Link</a>
         <hr>
         </p>
+        <div class="figuras">
         <figure>
 
             <img src="img/pacotes/6ccd9bf7-6d89-4a75-b6fd-7c007a72740a.webp" width="300" height="200" alt="Foz do Iguaçu">
@@ -34,12 +44,12 @@
             <img src="img/pacotes/kioto1.webp" width="300" height="200" alt="Kioto">
             <figcaption>Kioto</figcaption>
         </figure>
+        </div>
     </section>
     <section>
-        <h2>Taxas e Serviços</h2>
-        <p>Confira nossas taxas e serviços especiais!</p>
-        <caption>Tabela para taxas e serviços</caption>
-        <table border>
+        <h2>Taxas de serviços</h2>
+        <table>
+        <caption>Descrição de serviços e respectivos valores</caption>
             <thead>
             <tr>
                 <th>Serviço</th>
